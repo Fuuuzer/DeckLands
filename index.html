@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>DeckLands • Mesa de teste</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #143e34;
+      color: ivory;
+      font: 16px system-ui;
+    }
+    main {
+      height: 100dvh;
+    }
+    header,
+    footer {
+      position: fixed;
+      left: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 4%;
+      pointer-events: none;
+    }
+    header {
+      top: 0;
+      background: linear-gradient(#10291fbb, transparent);
+    }
+    b {
+      font: bold italic 32px Georgia;
+      color: #ffe18c;
+      text-shadow: 2px 3px #492605;
+    }
+    small {
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    footer {
+      bottom: 0;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(transparent, #08251de0);
+    }
+    button,
+    output {
+      font: bold 15px system-ui;
+      padding: 11px 17px;
+      border-radius: 13px;
+      background: #14372d;
+      color: white;
+      border: 2px solid #ffe29b;
+      box-shadow: 0 4px #362615;
+    }
+    button {
+      cursor: pointer;
+      pointer-events: auto;
+    }
+    button[aria-pressed="true"] {
+      background: #ffcb50;
+      color: #492605;
+    }
+    output {
+      position: fixed;
+      bottom: 82px;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+      white-space: nowrap;
+      font-size: 13px;
+    }
+    @media (max-width: 600px) {
+      button {
+        padding: 9px;
+        font-size: 12px;
+      }
+      small {
+        font-size: 9px;
+      }
+    }
+  </style>
+  <main></main>
+  <script type="module" src="/main.tsx"></script>
+</html>
