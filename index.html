@@ -3,15 +3,15 @@
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width,initial-scale=1"
-  /><title>DeckLands • Mesa de teste</title>
+  /><title>DeckLands • Mesa holográfica</title>
   <style>
     * {
       box-sizing: border-box;
     }
     body {
       margin: 0;
-      background: #143e34;
-      color: ivory;
+      background: radial-gradient(ellipse, #123340, #060f19 82%);
+      color: #efffff;
       font: 16px system-ui;
     }
     main {
@@ -24,63 +24,80 @@
       width: 100%;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      padding: 15px 4%;
+      justify-content: center;
       pointer-events: none;
     }
     header {
       top: 0;
-      background: linear-gradient(#10291fbb, transparent);
+      height: 7vh;
     }
     b {
-      font: bold italic 32px Georgia;
+      position: absolute;
+      left: 2%;
+      font: bold italic clamp(18px, 3vw, 32px) Georgia;
       color: #ffe18c;
-      text-shadow: 2px 3px #492605;
     }
     small {
-      font-weight: bold;
+      display: block;
+      font-size: 10px;
       letter-spacing: 2px;
+      font-weight: 700;
+    }
+    header button {
+      position: absolute;
+      right: 2%;
     }
     footer {
-      bottom: 0;
-      justify-content: center;
-      gap: 8px;
-      background: linear-gradient(transparent, #08251de0);
+      bottom: 1vh;
+      flex-direction: column;
+      gap: 5px;
     }
-    button,
-    output {
-      font: bold 15px system-ui;
-      padding: 11px 17px;
-      border-radius: 13px;
-      background: #14372d;
-      color: white;
-      border: 2px solid #ffe29b;
-      box-shadow: 0 4px #362615;
+    nav {
+      display: flex;
+      gap: 0.6vw;
     }
     button {
       cursor: pointer;
       pointer-events: auto;
+      font: bold 15px system-ui;
+      padding: 8px 15px;
+      background: #0e202d;
+      border: 1px solid #345362;
+      border-radius: 9px;
+      color: white;
     }
+    nav button {
+      width: min(17.8vw, 134px);
+      padding: 1vh 0;
+      font-size: clamp(10px, 1.6vw, 17px);
+    }
+    nav small {
+      font-size: clamp(7px, 0.8vw, 10px);
+      letter-spacing: 1px;
+      margin-bottom: 3px;
+    }
+    button:hover,
     button[aria-pressed="true"] {
-      background: #ffcb50;
-      color: #492605;
+      border-color: currentColor;
+      box-shadow: inset 0 0 16px #ffffff22;
+      transform: translateY(-3px);
     }
     output {
-      position: fixed;
-      bottom: 82px;
-      left: 50%;
-      transform: translateX(-50%);
-      pointer-events: none;
-      white-space: nowrap;
       font-size: 13px;
+      background: #08141eed;
+      border-radius: 20px;
+      padding: 4px 12px;
     }
-    @media (max-width: 600px) {
-      button {
-        padding: 9px;
+    @media (max-height: 640px) {
+      nav small {
+        display: none;
+      }
+      header button {
+        padding: 3px 7px;
         font-size: 12px;
       }
-      small {
-        font-size: 9px;
+      output {
+        font-size: 11px;
       }
     }
   </style>

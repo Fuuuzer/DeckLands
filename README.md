@@ -2,9 +2,9 @@
 
 Jogo de cartas 3D para navegador em desenvolvimento. O Milharal e o Reino da Pamonha disputam quatro faixas de um tabuleiro vivo.
 
-## Mesa livre · v0.0.1
+## Mesa holográfica · v0.0.2
 
-Escolha Milho ou Pamonha e clique em qualquer um dos oito terrenos para posicionar ou substituir uma criatura. Com Retirar, clique na peça que deseja remover. Reiniciar restaura a formação inicial.
+Escolha Soldado ou Capitão para o Milharal (âmbar), Pamonhinha ou Chef para o Reino da Pamonha (turquesa). Clique em um + na metade inferior. Use Retirar antes de trocar uma criatura. Reiniciar restaura a formação inicial. A restrição por reino é experimental.
 
 Esta versão testa escala, câmera e interação. Os modelos são provisórios. Ainda não há decks jogáveis, combate ou multiplayer.
 
